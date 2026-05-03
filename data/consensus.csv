@@ -1,8 +1,8 @@
 buy,consensus,hold,sell,strongBuy,strongSell,symbol
-26,Buy,7,1,0,0,AAPL
-36,Buy,2,0,0,0,AMZN
-35,Buy,8,2,1,0,META
-30,Buy,4,2,0,0,MSFT
-21,Buy,13,3,1,0,NFLX
-36,Buy,3,1,1,0,NVDA
-23,Buy,7,2,1,0,TSLA
+24,Buy,15,1,6,2,AAPL
+51,Buy,4,0,15,0,AMZN
+51,Buy,5,0,11,0,META
+45,Buy,1,0,12,0,MSFT
+22,Buy,13,1,9,0,NFLX
+48,Buy,3,1,12,0,NVDA
+17,Buy,18,6,4,2,TSLA
